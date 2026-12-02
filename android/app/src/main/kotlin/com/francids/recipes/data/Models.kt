@@ -5,7 +5,7 @@ import org.json.JSONObject
 
 /**
  * A recipe stored locally. [image] is either an absolute local file path or a
- * remote URL, mirroring the data model used by the previous Flutter app.
+ * remote URL.
  */
 data class Recipe(
     val id: String,

@@ -20,14 +20,12 @@
 La aplicación móvil está desarrollada de forma nativa para Android con:
 
 - **Kotlin**
-- **Jetpack Compose** con el sistema visual original de la app Flutter
+- **Jetpack Compose** con el sistema visual original de la app
 - **Navigation Compose**
 - **Coil** para la carga de imágenes
 - **OkHttp** para la API
 - **ZXing** para los códigos QR
 - Persistencia local en JSON y almacenamiento privado de la aplicación
-
-No se requiere Flutter ni un runtime multiplataforma para compilar o ejecutar la app.
 
 La recuperación del diseño original, la paleta, la tipografía, los componentes y las
 comprobaciones de contraste y accesibilidad se documentan en [`android/DESIGN.md`](android/DESIGN.md).
@@ -101,15 +99,3 @@ La app responde a:
 
 - `recipes://auth?token=...` para completar el inicio de sesión con Google.
 - `recipes://sharing?id=...` y `https://recipes.francids.com/sharing?id=...` para abrir una receta compartida.
-
-## Migración desde Flutter
-
-La versión anterior estaba implementada con Flutter, Riverpod, Hive y paquetes Material/Cupertino. La migración conserva:
-
-- Los mismos endpoints de la API y el mismo formato de datos.
-- Las traducciones existentes en `assets/messages/`.
-- La tipografía Montserrat y los recursos visuales.
-- La compatibilidad con los enlaces de compartición y el callback de OAuth.
-- El formato de exportación/importación de recetas.
-
-El código Flutter anterior permanece disponible en el historial de Git del repositorio.

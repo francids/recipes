@@ -22,7 +22,7 @@ import com.francids.recipes.R
 val DeepOrange = Color(0xFFFF5722)
 
 /**
- * Custom palette recovered from the original Flutter app. These are intentionally
+ * Custom palette for the app. These are intentionally
  * plain brand/neutral values rather than Material tonal roles.
  */
 @Immutable

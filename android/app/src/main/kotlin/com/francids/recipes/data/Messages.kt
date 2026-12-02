@@ -4,7 +4,7 @@ import android.content.Context
 import org.json.JSONObject
 
 /**
- * Loads the JSON translation files that were already part of the Flutter app.
+ * Loads the JSON translation files bundled with the app.
  * Keeping the same files means every existing translation is preserved.
  */
 object Messages {

@@ -1,6 +1,6 @@
 # Diseño: port nativo del diseño original
 
-La interfaz se ha reconstruido tomando como referencia el diseño original de la app Flutter
+La interfaz se ha reconstruido tomando como referencia el diseño original de la app
 (commit `b9b3dbf`) y reescribiendo su implementación en Kotlin/Jetpack Compose. No se usa el
 lenguaje visual de Material 3 Expressive ni sus roles tonales como base del diseño.
 
@@ -73,7 +73,7 @@ Montserrat, con la escala original:
 - Separación de 12 dp entre tarjetas y de 8 dp entre chips.
 - Contenido inferior con 140 dp para no quedar bajo la píldora/FAB.
 - Barra de estado y navegación respetadas con `WindowInsets`.
-- Lista de recetas en una columna o rejilla de dos columnas, como en Flutter.
+- Lista de recetas en una columna o rejilla de dos columnas.
 
 ## Accesibilidad
 
